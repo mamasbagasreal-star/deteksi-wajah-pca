@@ -1,0 +1,7 @@
+lfw/
+lfw.tgz
+lfw_funneled.tgz
+att_faces/
+*.pkl
+__pycache__/
+.streamlit/
